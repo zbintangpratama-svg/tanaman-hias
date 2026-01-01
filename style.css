@@ -1,0 +1,152 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-image: url("img/daun-bg.png.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.85);
+  z-index: -1;
+}
+
+/* HEADER / BANNER */
+.banner {
+  background: linear-gradient(135deg, #2e7d32, #66bb6a);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.banner h1 {
+  font-size: 32px;
+}
+
+.banner p {
+  font-size: 16px;
+  margin-top: 5px;
+}
+#datetime {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+
+/* NAVIGATION */
+nav {
+  background-color: #1b5e20;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 15px 20px;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background-color: #4caf50;
+}
+
+/* CONTENT */
+.content {
+  background-color: #ffffff;
+  margin: 30px auto;
+  padding: 25px;
+  width: 85%;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.content h2 {
+  color: #2e7d32;
+  margin-bottom: 10px;
+}
+
+/* GALLERY */
+.gallery {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  width: 30%;
+  background: #f1f8e9;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card p {
+  padding: 12px;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* FORM */
+form label {
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 15px;
+  border: 1px solid #a5d6a7;
+  border-radius: 6px;
+}
+
+button {
+  background: linear-gradient(135deg, #43a047, #66bb6a);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #2e7d32, #43a047);
+}
+
+/* FOOTER */
+footer {
+  background-color: #1b5e20;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
